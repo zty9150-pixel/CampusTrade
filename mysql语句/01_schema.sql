@@ -67,6 +67,17 @@ CREATE TABLE category (
                           CHECK (status IN (0, 1))
 ) ENGINE=InnoDB;
 
+/*
+商品状态：
+数值	状态
+0	待审核
+1	在售
+2	交易锁定
+3	已售出
+4	已下架
+5	审核未通过
+ */
+
 -- 创建闲置商品表
 CREATE TABLE listing (
                          id BIGINT PRIMARY KEY AUTO_INCREMENT,
